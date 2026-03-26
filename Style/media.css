@@ -1,0 +1,591 @@
+@media (max-width:1140px) {
+    .film__box {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 20px;
+        width: 530px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .title {
+        margin: 30px auto;
+    }
+
+    .collect__box::-webkit-scrollbar {
+        width: 0;
+    }
+
+    .collect__box {
+        overflow: hidden;
+        overflow-x: scroll;
+
+    }
+
+    .collect__card:hover {
+        box-shadow: none;
+    }
+
+    .collect__play,
+    .collect__title {
+        transform: none;
+    }
+
+    .collect__card {
+
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width:1000px) {
+    .series__card {
+        height: 400px;
+    }
+
+    .collect__card {
+        width: 300px;
+        height: 180px;
+    }
+
+    .widow {
+        background: #292d31bf;
+
+    }
+
+    .widow__btn {
+        margin: 0 auto;
+        display: block;
+    }
+
+    .widow__title {
+        margin: 0 auto;
+        display: block;
+    }
+
+    .widow__text {
+        color: #fff;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .film__card {
+        height: 350px;
+    }
+
+    .intro {
+        height: 500px;
+    }
+
+    .intro__title {
+        font-size: 60px;
+        text-align: center;
+    }
+
+    .intro__text {
+        text-align: center;
+    }
+
+    .intro__box {
+        align-items: center;
+        gap: 45px;
+    }
+
+    .intro__button {
+        padding: 15px 40px;
+    }
+
+    .header__top {
+        padding: 15px;
+    }
+
+    .header__img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .nav__link span {
+        padding: 35px 13px;
+    }
+
+}
+
+@media (max-width:800px) {
+    .footer__imgs {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer__text {
+        font-size: 18px;
+    }
+
+    .item__title {
+        font-size: 20px;
+    }
+
+    .item__title,
+    .item__play {
+        transform: none;
+    }
+
+    .series__grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+    }
+
+    .item {
+        gap: 25px;
+    }
+
+    .series__card {
+        margin-left: auto;
+        margin-right: auto;
+        max-width: 600px;
+        height: 300px;
+    }
+
+    .series__title,
+    .series__text,
+    .series__btn {
+        transform: none;
+    }
+
+    .series__title {
+        font-size: 35px;
+    }
+
+    .series__text {
+        font-size: 15px;
+    }
+
+    .series__card {
+        gap: 10px;
+    }
+
+    .collect__card {
+        width: 280px;
+        height: 170px;
+    }
+
+    .widow {
+        height: 400px;
+    }
+
+    .title {
+        font-size: 26px;
+        margin: 26px auto;
+    }
+
+    .film__card {
+        height: 330px;
+        gap: 10px;
+    }
+
+    .intro {
+        height: 400px;
+    }
+
+    .intro__box {
+        gap: 40px;
+        height: 450px;
+    }
+
+    .intro__title {
+        font-size: 50px;
+    }
+
+    .intro__text {
+        font-size: 15px;
+    }
+
+    .intro__button {
+        padding: 14px 35px;
+    }
+
+    .nav__img img {
+        width: 92px;
+        height: 38px;
+    }
+
+    .nav__link span {
+        padding: 33px 10px;
+    }
+}
+
+@media (max-width:600px) {
+    .footer__box {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer__imgs {
+        flex-direction: row;
+    }
+
+    .footer__text {
+        font-size: 16px;
+    }
+
+    .item__title {
+        font-size: 18px;
+    }
+
+    .item {
+        gap: 20px;
+    }
+
+    .series__grid {
+        grid-template-rows: repeat(3, 1fr);
+    }
+
+    .item:first-child {
+        grid-row: span 1;
+        height: 200px;
+    }
+
+    .series__text {
+        display: -webkit-box;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        overflow-y: scroll;
+    }
+
+    .series__card {
+        padding: 10px;
+    }
+
+    .collect__play {
+        width: 30px;
+        height: 30px;
+        margin-bottom: 15px;
+    }
+
+    .collect__card {
+        width: 270px;
+        height: 165px;
+    }
+
+    .collect__title {
+        font-size: 18px;
+    }
+
+    .widow {
+        height: 350px;
+    }
+
+    .widow__text {
+        font-size: 16px;
+        max-width: 400px;
+        padding: 0;
+    }
+
+    .widow__btn {
+        margin-top: 20px;
+    }
+
+    .widow__title {
+        width: 350px;
+        height: 70px;
+        margin-bottom: 20px;
+    }
+
+    .title {
+        margin: 16px auto;
+        font-size: 24px;
+    }
+
+    .film__card__text,
+    .film__card__img,
+    .film__card__title,
+    .film__card__time {
+        transform: none;
+        transform: rotate(0);
+    }
+
+    .film__card__time {
+        padding: 5px 15px;
+    }
+
+    .film__card__text {
+
+        margin: 0 auto;
+        max-width: 200px;
+        width: 100%;
+        display: -webkit-box;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        overflow-y: scroll;
+        text-align: center;
+        font-size: 13px;
+        line-height: 16px;
+    }
+
+    .film__card__text::-webkit-scrollbar {
+        width: 0;
+    }
+
+    .film__card__img {
+        width: 35px;
+        height: 37px;
+    }
+
+    .film__card__title {
+        font-size: 18px;
+        font-weight: 700;
+    }
+
+    .film__box::-webkit-scrollbar {
+        width: 0;
+
+    }
+
+
+    .film__box {
+        display: flex;
+        overflow: hidden;
+        overflow-x: scroll;
+        max-width: 500px;
+        width: 100%;
+    }
+
+    .film__card:hover {
+        box-shadow: 0 0 0;
+    }
+
+    .film__card {
+        justify-content: center;
+        height: 250px;
+        width: 200px;
+        gap: 15px;
+        padding: 32px 10px 10px;
+        flex-shrink: 0;
+    }
+
+    .film__card__text {
+        line-height: 120%;
+    }
+
+    .close,
+    .menu {
+        display: block;
+    }
+
+    header {
+        overflow: hidden;
+    }
+
+    .nav__list {
+        position: absolute;
+        top: 0;
+        right: 0;
+        transform: translateX(100%);
+        flex-direction: column;
+        background-color: var(--dark);
+        height: 100vh;
+        z-index: 10;
+        padding-top: 50px;
+        padding: 30px;
+        transition: 0.5s;
+        position: fixed;
+    }
+
+    .close img {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+    }
+
+    #check:checked+.nav__list {
+        transform: translate(0);
+        transition: 0.5s;
+    }
+
+    .nav {
+        padding: 10px 0;
+    }
+
+    .intro {
+        height: 300px;
+    }
+
+    .intro__box {
+        gap: 10px;
+        height: 300px;
+    }
+
+    .intro__text {
+        font-size: 14px;
+        max-width: 400px;
+    }
+
+    .intro__title {
+        font-size: 40px;
+    }
+
+    .intro__card:nth-child(1) {
+        gap: 10px;
+    }
+
+    .intro__card:nth-child(2) {
+        gap: 10px;
+    }
+
+    .intro__button {
+        padding: 12px 30px;
+        font-size: 13px;
+    }
+
+    .header__top {
+        padding: 8px 0;
+    }
+
+    .header__top__img {
+        width: 40px;
+        height: 30px;
+    }
+
+    .header__top__text {
+        font-size: 14px;
+    }
+
+    .nav__img {
+        font-size: 14px;
+    }
+
+    .nav__img img {
+        width: 75px;
+        height: 25px;
+    }
+
+    .nav__link span {
+        padding: 29px 8px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width:400px) {
+    .series__grid {
+        gap: 15px;
+    }
+
+    .item {
+        height: 100px;
+    }
+
+    .item__title {
+        font-size: 16px;
+    }
+
+    .item {
+        gap: 15px;
+    }
+
+    .series__text {
+        -webkit-line-clamp: 3;
+        line-height: 150%;
+        font-size: 14px;
+    }
+
+    .series__title {
+        font-size: 25px;
+
+    }
+
+    .series__card {
+        height: 250px;
+        gap: 20px;
+    }
+
+    .collect__play {
+        width: 25px;
+        height: 25px;
+        margin-bottom: 15px;
+    }
+
+    .collect__card {
+        width: 260px;
+        height: 155px;
+    }
+
+    .collect__title {
+        font-size: 16px;
+    }
+
+    .widow__text {
+        max-width: 300px;
+        display: -webkit-box;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        overflow-y: scroll;
+        padding: 0;
+    }
+
+    .widow__title {
+        width: 200px;
+        height: 40px;
+    }
+
+    .title {
+        font-size: 22px;
+        margin: 10px auto;
+    }
+
+    .intro__text {
+        margin: 0 auto;
+        max-width: 200px;
+        width: 100%;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        overflow-y: scroll;
+        text-align: center;
+        font-size: 13px;
+        line-height: 14px;
+    }
+
+    .intro {
+        height: 200px;
+    }
+
+    .intro__box {
+        height: 200px;
+    }
+
+
+    .intro__title {
+        font-size: 28px;
+
+    }
+
+    .intro__button {
+        padding: 8px 20px;
+    }
+
+    .header__top {
+        padding: 6px 0;
+    }
+
+    .header__top__img {
+        width: 28px;
+        height: 20px;
+    }
+
+    .header__top__text {
+        font-size: 12px;
+    }
+
+    .nav__img {
+        font-size: 13px;
+    }
+
+    .nav__img img {
+        margin-bottom: 5px;
+        width: 60px;
+        height: 20px;
+    }
+}
